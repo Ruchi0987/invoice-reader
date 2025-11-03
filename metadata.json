@@ -1,0 +1,5 @@
+{
+  "name": "AI Invoice Assistant",
+  "description": "An AI-powered application to analyze tax invoices, generate images from text, and answer tax-related questions with low-latency responses. Upload an invoice to extract key information with explanations, create visuals using advanced image generation, and chat with an AI assistant for quick answers.",
+  "requestFramePermissions": []
+}
